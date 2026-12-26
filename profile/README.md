@@ -15,4 +15,5 @@ hand into one place, and shows what you own, what you owe, what you spend, and w
 
 Adding a bank, a broker or an Overview widget starts with one command: [how to extend Olvos](https://olvos.app/extending).
 
-Olvos is in beta and licensed under the AGPL-3.0.
+Olvos is created and maintained by [@dimitrisnr](https://github.com/dimitrisnr). It is in beta and licensed under the
+AGPL-3.0.
